@@ -74,14 +74,14 @@ def render_resume(resume: TailoredResume, company: str, title: str, day: date | 
     for role in resume.experience:
         story.append(Spacer(1, 3))
         story.append(_two_col(Paragraph(f"{escape(role.title)} | {escape(role.company)}", S["role"]),
-                              _p(f"{role.location}  {role.dates}".strip(), "meta"), width))
+                              _p(" | ".join(x for x in (role.location, role.dates) if x), "meta"), width))
         story.append(ListFlowable([ListItem(_p(b, "bullet"), leftIndent=10) for b in role.bullets],
                                   bulletType="bullet", start="•", leftIndent=10, bulletFontSize=8))
 
     story += _section("Education")
     for e in resume.education:
         story.append(_two_col(Paragraph(f"<b>{escape(e.degree)}</b> | {escape(e.school)}", S["body"]),
-                              _p(f"{e.location}  {e.dates}".strip(), "meta"), width))
+                              _p(" | ".join(x for x in (e.location, e.dates) if x), "meta"), width))
 
     if resume.certifications:
         story += _section("Certifications") + [_p(" • ".join(resume.certifications), "body")]

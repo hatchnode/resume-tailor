@@ -8,14 +8,14 @@ button { border: 1px solid #c7cdd6; background: #fff; border-radius: 6px; paddin
 button.primary { background: #1f3a5f; color: #fff; border-color: #1f3a5f; }
 button.danger { color: #a32020; border-color: #e2b4b4; }
 button:disabled { opacity: .5; cursor: default; }
-.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
 @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
 table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; font-size: 13px; }
 th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eceff3; vertical-align: top; }
 th { background: #eef1f5; font-weight: 600; }
 tr.selected { background: #eef4ff; }
 td a { color: #1f3a5f; word-break: break-all; }
-.badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; }
+.badge { display: inline-block; white-space: nowrap; padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; }
 .badge.new { background: #e8eefb; color: #23498f; }
 .badge.done { background: #e3f4e8; color: #1e6b35; }
 .badge.warned { background: #fff2d6; color: #8a5a00; }
