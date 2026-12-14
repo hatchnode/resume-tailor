@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/.env
+backend/service_account*.json
+backend/output/
+backend/master_resume.*
+
+# Node
+node_modules/
+.next/
+frontend/.env.local
